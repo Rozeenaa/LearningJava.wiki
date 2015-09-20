@@ -31,7 +31,7 @@ Sr.No	Object	Class
 5	Object created many times as per requirement.	Class is declared once.
 6	Object allocates memory when it is created.	Class does not allocates memory when it is created.
 
- **# What are Primitive Data types in Java? **
+# ** What are Primitive Data types in Java? **
 
 Java  has eight primitive data types : Byte , short , int , long , char , Boolean , float ,  and double. Anything else is a non-primitive type. A primitive is a basic data type that’s not built out of other data types. It can only represent one single value.
 
@@ -39,7 +39,7 @@ Java  has eight primitive data types : Byte , short , int , long , char , Boolea
 
 A variable of a non-primitive type doesn’t contain the value directly, instead it is a refrence ( similar to a pointer) to an object. ( It  is not possible in Java to create  user defined value types).
 
-**Diffrence between Primitive and Non-primitive Data types :-**
+**# Diffrence between Primitive and Non-primitive Data types :-**
 
 The main value is in their actual “value”. Primitive data types are all defined by the language specifications are standard across all platform and their value is merely a number. 
 
@@ -56,4 +56,3 @@ Note that byte, short, char , and int are all actually stored in 32 bits with th
 Primitive types always have a value i.e. number. The default initialization value for the instance and class (static) variable with 0 (for Boolean it is the literal “false”).
 
 Non-primitive are “Refrence-types”. These include class-based types, either core library defined or user defined, or array types ( no class definition). The value assigned to variables of reference type will either be a reference to an object or null. A null value meaning it does not currently refers to any instance in memory is initialization default for instance and class variables.
-
