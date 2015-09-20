@@ -2,7 +2,7 @@
 
 An object can be a variable a data structure or a function. In the class based object oriented programming paradigm, “object” refers to a particular instance of a class where the object can be a combinations of variables  , functions and data structures. As the object oriented implies objects are keys to understanding object oriented technology. You can look around you now and see many examples of real world objects your dog , your desk , your  television set and your book.
 
-**## Defination :-** 
+**Defination :-**
 
 “An object is a software bundle of variables and related methods.”
 
@@ -10,12 +10,12 @@ An object can be a variable a data structure or a function. In the class based o
 
 A class is nothing but a blueprint or a template for creating different objects which defines its properties and behaviors. Java class objects exibit the properties and behavior define by its class. A class can contains fields and methods to describe the behavior of an object. 
 
-**## What does java class consist :-** 
+**What does java class consist :-**
 
 	When we create class in java the first step is keyword “class” and the name of the class or the identifier we can say.  
 	Next is class body which starts with curly braces {} and between this all things related with that class means their property and method will come here. 
 
-**## Template is :**
+ **Template is :**
 
 Class(name of the class){
 (Here define number of class)
@@ -31,15 +31,15 @@ Sr.No	Object	Class
 5	Object created many times as per requirement.	Class is declared once.
 6	Object allocates memory when it is created.	Class does not allocates memory when it is created.
 
-**# What are Primitive Data types in Java? **
+**#  What are Primitive Data types in Java? **
 
 Java  has eight primitive data types : Byte , short , int , long , char , Boolean , float ,  and double. Anything else is a non-primitive type. A primitive is a basic data type that’s not built out of other data types. It can only represent one single value.
 
-**# What are Non-Primitive Data types in Java? **
+**# What are Non-Primitive Data types in Java?** 
 
 A variable of a non-primitive type doesn’t contain the value directly, instead it is a refrence ( similar to a pointer) to an object. ( It  is not possible in Java to create  user defined value types).
 
-# **Diffrence between Primitive and Non-primitive Data types :-**
+**Diffrence between Primitive and Non-primitive Data types :-**
 
 The main value is in their actual “value”. Primitive data types are all defined by the language specifications are standard across all platform and their value is merely a number. 
 
