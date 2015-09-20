@@ -1,5 +1,4 @@
-
-** # What is Object in Java?**
+ # **What is Object in Java?**
 
 An object can be a variable a data structure or a function. In the class based object oriented programming paradigm, “object” refers to a particular instance of a class where the object can be a combinations of variables  , functions and data structures. As the object oriented implies objects are keys to understanding object oriented technology. You can look around you now and see many examples of real world objects your dog , your desk , your  television set and your book.
 
