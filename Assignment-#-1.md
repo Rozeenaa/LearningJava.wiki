@@ -31,7 +31,7 @@ Sr.No	Object	Class
 5	Object created many times as per requirement.	Class is declared once.
 6	Object allocates memory when it is created.	Class does not allocates memory when it is created.
 
-**# What are Primitive Data types in Java? **
+**#  What are Primitive Data types in Java? **
 
 Java  has eight primitive data types : Byte , short , int , long , char , Boolean , float ,  and double. Anything else is a non-primitive type. A primitive is a basic data type that’s not built out of other data types. It can only represent one single value.
 
