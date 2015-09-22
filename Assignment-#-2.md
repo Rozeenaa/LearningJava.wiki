@@ -94,7 +94,39 @@ A constructor that have parameter is known as parameterized constructor.
 
 **# Example of parameterized constructor**
 
+In this example we have created the constructor of student class that have two parameters. We can have any number of parameters in the constructor. 
 
+`class student4{`
+
+`int id;`
+
+`string name;`
+
+`student4(int i,string n){`
+
+`id=i;`
+
+`name=n;`
+
+`}`
+
+`void display(){`
+
+`system.out.println(id+" "+name):}`
+
+`Public static void main(string args[]){`
+
+`student4 s1=new student4(111,"Karan");`
+
+`student4 s2=new student4(222,"Aryan");`
+
+`s1.display();`
+
+`s2.display();`
+
+`}`
+
+`}`
 
 
 
