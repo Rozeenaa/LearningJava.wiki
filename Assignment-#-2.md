@@ -46,6 +46,14 @@ Java provides a number of non-access modifiers to achieve many other functionali
 Constructors in java is special type of method that is used to initialize the object. 
 Java constructor is invoked at the time of object creation. It construct the values i.e. provide data for the object that is why it is known as **Constructor**.
 
+**# Rules for creating Java constructor:**
+
+There are basically two rules defined for the constructors.
+
+**1.** Constructor name must be same as its class name.
+
+**2.** Constructor must have no explicit return type.
+
 
 
 
