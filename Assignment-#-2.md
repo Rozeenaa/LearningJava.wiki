@@ -7,3 +7,21 @@ Modifiers are keywords that you add to these definations to change their meaning
 **2.** Non Access Modifiers 
 
 To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable. The modifier preceds the rest of the statement as in the following example.
+
+`Public Class classname{``
+
+``//...``
+
+``}``
+
+``Private boolean myflag;``
+
+``static final double weeks= 9.5;``
+
+``protected static void main (string [] arguments) {``
+
+`// body of method`
+
+`}`
+
+**# Access Control Modifiers:**
