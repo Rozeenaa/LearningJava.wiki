@@ -88,6 +88,11 @@ In this example we are creatinng the no-arg constructor in the Bike class. It wi
 
 `}`
 
+**# Java Parameterized Constructor**
+
+A constructor that have parameter is known as parameterized constructor. 
+
+**# Example of parameterized constructor**
 
 
 
