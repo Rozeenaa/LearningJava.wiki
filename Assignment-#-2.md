@@ -27,3 +27,8 @@ To use a modifier, you include its keyword in the defination of a cl;ass, method
 **# Access Control Modifiers:**
 
 Java provides a number of access modifiers to set access levels for classes, variables, methods and constructors. The four access levels are : 
+* Visible to the package, the default.No modifiers are needed.
+* Visible to the class only (Private) .
+* Visible to the world (Public).
+* Visible to the package and all subclasses (Protected).
+
