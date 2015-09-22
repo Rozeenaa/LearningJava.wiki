@@ -54,6 +54,40 @@ There are basically two rules defined for the constructors.
 
 **2.** Constructor must have no explicit return type.
 
+**# Types of Java Constructors:**
+
+There are two types of java constructors.
+
+**1.** Default Constructor (no-arg constructors)
+
+**2.** Parameterized Constructor
+
+**# Java Default Constructors:**
+
+A constructor that has no parameter is known as default constructor.
+
+**# Syntax of default constructor**
+
+class-name(){}
+
+**# Example of default constructor**
+
+In this example we are creatinng the no-arg constructor in the Bike class. It will be invokes at the time of object creation.
+
+`Class Bike1{`
+
+`Bike1(){`
+
+`system.out.println("Bike is created");}`
+
+`Public static void main(string args[]){`
+
+`Bike1 b=new Bike1();`
+
+`}`
+
+`}`
+
 
 
 
