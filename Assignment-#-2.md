@@ -5,3 +5,5 @@ Modifiers are keywords that you add to these definations to change their meaning
 **1.** Java Access Modifiers
 
 **2.** Non Access Modifiers 
+
+To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable. The modifier preceds the rest of the statement as in the following example.
