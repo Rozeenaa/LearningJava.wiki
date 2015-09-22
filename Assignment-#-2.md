@@ -41,3 +41,13 @@ Java provides a number of non-access modifiers to achieve many other functionali
 * The **Abstract** modifier for creating abstract classes and methods.
 * The **Synchronized** and **volatile** modifiers which are used for threads.
 
+**# Constructors in Java**
+
+Constructors in java is special type of method that is used to initialize the object. 
+Java constructor is invoked at the time of object creation. It construct the values i.e. provide data for the object that is why it is known as **Constructor**.
+
+
+
+
+
+
