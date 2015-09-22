@@ -36,3 +36,8 @@ Java provides a number of access modifiers to set access levels for classes, var
 
 Java provides a number of non-access modifiers to achieve many other functionality.
 
+* The **Static** modifier for creating class methods and variables.
+* The **Final** modifier for finalizing the implementation of classes, methods and variables.
+* The **Abstract** modifier for creating abstract classes and methods.
+* The **Synchronized** and **volatile** modifiers which are used for threads.
+
