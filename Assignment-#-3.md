@@ -8,4 +8,26 @@ Java.util.Scanner class is a simple text scanner which can parse primitive type 
 
 * A scanner is not safe for multithreaded use without external synchronization.
 
+**Class Declaration:**
+
+Public final class scanner
+
+extends object
+
+implements iterator<string>
+
+**There are many others classes used in java for consol input.**
+
+* lang
+
+* math
+
+* applet
+
+* awt
+
+* sql
+
+* io
+
 
