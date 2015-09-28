@@ -10,11 +10,11 @@ Java.util.Scanner class is a simple text scanner which can parse primitive type 
 
 **Class Declaration:**
 
-Public final class scanner
+P`ublic final class scanner`
 
-extends object
+`extends object`
 
-implements iterator<string>
+`implements iterator<string>`
 
 **There are many others classes used in java for consol input.**
 
@@ -30,4 +30,79 @@ implements iterator<string>
 
 * io
 
+**# java.lang.math Class:**
 
+The java.lang.math class contains method for performing basic numeric operations such as the elementory exponential , logarithm, square root and trignometric functions.
+
+**Class Declaration:**
+
+Following is the declaration for java.lang.math class: 
+
+`Public final class math `
+
+`extends object`
+
+**Class Methods:**
+
+Some methods of this class are:
+
+* Static double abs (double a)
+
+* Static float abs(float a)
+
+* Static int abs(int a)
+
+* Static long abs(long a)
+
+* Static double acos (double a)
+
+* Static double asin (double a)
+
+* Static double atan (double a)
+
+* Static double atan2 (double y , double x)
+
+* Static double cbrt (double a)
+
+* Static double ceil (double a)
+
+* Static double copysign (double magnitude , double sign)
+
+* Static double cos (double a)
+
+* Static double cosh (double x)
+
+* Static double exp (double x)
+
+* Static double expm (double x)
+
+* Static double floor (double a)
+
+* Static int getExponent (double d)
+
+* Static int getExponent (float f)
+
+* Static double hypot (double x, double y)
+
+* Static double log (double a)
+
+* Static double log10 (double a)
+
+* Static double log1p (double x)
+
+* Static double max (double a , double b)
+
+* Static double random()
+
+* Static long max (int a, int b)
+
+* Static int max (int a, int b)
+
+* Static float min (float a, float b)
+
+* Static int min  (int fa , int b)
+
+* Static double min (double a , double b)
+
+
+***
