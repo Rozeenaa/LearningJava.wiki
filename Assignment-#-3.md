@@ -1,4 +1,4 @@
-**# Java.util.Scanner :**
+### **# Java.util.Scanner :**
 
 Java.util.Scanner class is a simple text scanner which can parse primitive type and string using regular expressions. Following are important points about Scanner. 
 
@@ -30,7 +30,7 @@ P`ublic final class scanner`
 
 * io
 
-**# java.lang.math Class:**
+### **# java.lang.math Class:**
 
 The java.lang.math class contains method for performing basic numeric operations such as the elementory exponential , logarithm, square root and trignometric functions.
 
@@ -104,7 +104,7 @@ Some methods of this class are:
 
 * Static double min (double a , double b)
 
-**# What is Garbage Collector ? **
+## **What is Garbage Collector ? **
 
 The garbage collector is a program which runs on the Java virtual Machine which get rid of objects which are not being used by a Java application anymore. It is a form of automatic management.
 
