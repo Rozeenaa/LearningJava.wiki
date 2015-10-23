@@ -1,4 +1,4 @@
-**Abstract:**
+# **Abstract:**
 
 A java abstract class is a class which cannot be instantiated, meaning you cannot create new instance of an abstract class. The purpose of an abstract class is to function as a base for subclasses.
 
@@ -24,7 +24,7 @@ An abstract method has no implementation. It just has a method signature.
 
 If a class has an abstract method, the whole class must be declared abstract. Not all methods in an abstract class have to be abstract methods. An abstract class can have a mixture of abstract and non-abstract methods.
 
-**Interface**
+# **Interface**
 
 An interface is a refrence type in java, it is similar to class, it is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface. 
 
