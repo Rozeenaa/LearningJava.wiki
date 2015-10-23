@@ -9,3 +9,17 @@ In java you declare that a class is abstract by adding the abstract keyword to t
 `public abstract class MyClass { `
 
 `}`
+
+**Abstract Methods**
+
+An abstract class can have absract methods. You declare a method abstract by adding the abstract keyword in front of the method declaration. Here is a java abstract method example : 
+
+`public abstract class MyClass { `
+
+`public abstract void abstractMethod();`
+
+`}`
+
+An abstract method has no implementation. It just has a method signature. 
+
+If a class has an abstract method, the whole class must be declared abstract. Not all methods in an abstract class have to be abstract methods. An abstract class can have a mixture of abstract and non-abstract methods.
