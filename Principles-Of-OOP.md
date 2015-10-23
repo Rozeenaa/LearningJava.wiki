@@ -24,3 +24,12 @@ In short, data abstraction is nothing more than the implementation of an object 
 
 Inheritance is a way to reuse code of existing objects, or to establish as subtype from an existing object, or both, depending upon programmming language support. In classical inheritance where objects are defined by classes, classes can inherit attributes and behavior from pre-existing classes called base classes, superclasses, parent classes or ancestor classes. The resulting classes are known as derived classes, subclasses or child classes. The relationship of classes through inheritance gives rise to a hierarchy.
 
+**4. Polymorphism**
+
+Polymorphism mean one name, many forms. Polymorphism manifests itself by having multiple methods all with the same name, but slightly diffrent functionality.
+
+There are two basic types of polymorphism .
+
+Overriding also called run-time polymorphism. For method overloading, the compiler determines which method will be executed, and this dicision is made when the code gets compiled. 
+
+Overloading, which is referred to as compile-time polymorphism. Method will be used for overriding is determined at runtime based on the dynamic type of an object.
