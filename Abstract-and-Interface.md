@@ -23,3 +23,17 @@ An abstract class can have absract methods. You declare a method abstract by add
 An abstract method has no implementation. It just has a method signature. 
 
 If a class has an abstract method, the whole class must be declared abstract. Not all methods in an abstract class have to be abstract methods. An abstract class can have a mixture of abstract and non-abstract methods.
+
+**Interface**
+
+An interface is a refrence type in java, it is similar to class, it is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface. 
+
+Along with abstract methods an interface may also contain constants, default methods, static methods, and nested types. Method bodies exist only for default methods and static methods. 
+
+**Declaring Interfaces:**
+
+The interface keyword is used to declare an interface. Here is a simple example to declare an interface:
+
+Below given is an example of interface:
+
+
