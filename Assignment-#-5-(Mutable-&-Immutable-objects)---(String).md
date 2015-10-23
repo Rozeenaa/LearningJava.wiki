@@ -71,43 +71,44 @@ hello.
 
 Here is the list of methods supported by string class:
 
-1. char charAt(int index)
+**1.** char charAt(int index)
 
-2. int compareTo(object o)
+**2.** int compareTo(object o)
 
-3. int compareTo(String anotherString)
+**3.** int compareTo(String anotherString)
 
-4. int compareToIgnoreCase(String str)
+**4.** int compareToIgnoreCase(String str)
 
-5. static String copyValueOf(char[] data)
+**5.** static String copyValueOf(char[] data)
 
-6. boolean equals(Object anObject)
+**6.** boolean equals(Object anObject)
 
-7. byte getBytes()
+**7.** byte getBytes()
 
-8. int hashCode()
+**8.** int hashCode()
 
-9. String intern()
+**9.** String intern()
 
-10. int lastIndexOf(int ch)
+**10.** int lastIndexOf(int ch)
 
-11. int lastIndexOf(String str)
+**11.** int lastIndexOf(String str)
 
-12. int lenght()
+**12.** int lenght()
 
-13. boolean matches(String regex)
+**13.** boolean matches(String regex)
 
-14. String[] split(String regex)
+**14.** String[] split(String regex)
 
-15. String substring(int beginIndex)
+**15.** String substring(int beginIndex)
 
-16. char[] toCharArray()
+**16.** char[] toCharArray()
 
-17. String toLowerCase()
+**17.** String toLowerCase()
 
-18. String toString()
+**18.** String toString()
 
-19. String toUpperCase()
+**19.** String toUpperCase()
 
-20. String trim()
+**20.** String trim()
 
+***
