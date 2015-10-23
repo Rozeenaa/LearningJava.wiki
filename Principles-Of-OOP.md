@@ -8,4 +8,6 @@ Encapsulation is the hiding of data implementation by restricting access to acce
 
 An **accessors** is a method that is used to ask an object about itself. In OOP, these are usualy in the form of properties, which have a get method , which is an accessor method. However, accessor methods are not restricted to properties and can be any public method that gives information about the state of the object.
 
-A **Mutator** is public method that is used to modify the state of an object, while hidding the implementation of exactly how the data gets modified. It's the set method that lets the caller modify the member data behind 
+A **Mutator** is public method that is used to modify the state of an object, while hidding the implementation of exactly how the data gets modified. It's the set method that lets the caller modify the member data behind the scenes.
+
+A benefit of fencopsulation is that it can reduce system complexity.
