@@ -11,3 +11,12 @@ An **accessors** is a method that is used to ask an object about itself. In OOP,
 A **Mutator** is public method that is used to modify the state of an object, while hidding the implementation of exactly how the data gets modified. It's the set method that lets the caller modify the member data behind the scenes.
 
 A benefit of fencopsulation is that it can reduce system complexity.
+
+**2. Abstraction:** 
+
+Data abstraction and encapsulation are closely tied together, because a simple defination of data abstraction is the development of classes, objects, types in terms of their interfaces and functionality, instead of their implementation details. Abstraction denote a model, a view, or some other focused representation for an actual  item. 
+
+"An abstraction denotes the essential characteristics of an object that distinguish it from all other kinds of object and thus provide crispy defined conceptual boundaries, relative to the perspective of the viewre." 
+
+In short, data abstraction is nothing more than the implementation of an object that contains the same essential properties and actions we can find in the original object we are representing.
+
