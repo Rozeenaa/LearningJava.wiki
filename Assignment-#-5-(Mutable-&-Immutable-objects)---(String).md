@@ -31,3 +31,8 @@ A very simple immutable object is a object without any field. (For example a sim
   `only getter`
 
 `}`
+
+**String**
+
+
+
